@@ -1,6 +1,6 @@
 v0.10.0: Added the new Beacon star cluster, alongside nine wormhole-linked systems ruled by the Xuanyuan Realm; no new starships were implemented in this iteration.
 
-<img width="1000" height="650" alt="capture 17" src="https://github.com/user-attachments/assets/8efd2815-7bff-479e-91fc-5caf87ccac49" />
+<img width="1000" height="630" alt="capture 17" src="https://github.com/user-attachments/assets/2921ef90-da2a-44a7-b313-6907b2fdcf38" />
 
 v0.10.1: Built several colonized star systems for Space Traveler factions with their exclusive starships. Created the Beyond the Sky zone, added matching vessels, and introduced story missions focused on fending off Alien incursions.
 
@@ -20,7 +20,7 @@ v0.11.9: Polished dialogue logic, objective markers and reward balance for all e
 
 v0.12.0: Established multiple industrial star systems belonging to DN Corporation in the galactic southeast. Overhauled the faction’s full lineup of weaponry and starships, and spawned corrupted mutant aberrant hostiles that plague DN’s southern colonies.
 
-<img width="1000" height="650" alt="capture 18" src="https://github.com/user-attachments/assets/e3334744-04e2-41b9-b4b3-7aacaf1a27d8" />
+<img width="1000" height="630" alt="capture 18" src="https://github.com/user-attachments/assets/dbfc1067-01b2-4fbc-a6fe-742afd09bd33" />
 
 v0.12.1: Conducted a full comprehensive overhaul of the entire pre-existing star cluster network, refining terrain, resource spawns, faction patrol paths and lore consistency for all prior content.
 
@@ -42,4 +42,4 @@ v1.11.3: Released two additional Drak starship models, fixing the prior lack of 
 
 v1.12.0: Full UI optimization pass, revamping all lore descriptions, faction introductions, mission briefings and galactic map text interfaces for better readability and immersion.
 
-<img width="1000" height="650" alt="capture 19" src="https://github.com/user-attachments/assets/1c2579a8-c5d7-47a7-9ce6-a3cb6f1e8d7d" />
+<img width="1000" height="630" alt="capture 19" src="https://github.com/user-attachments/assets/04420a57-1d0f-43d5-9b12-8c005577e0ad" />
