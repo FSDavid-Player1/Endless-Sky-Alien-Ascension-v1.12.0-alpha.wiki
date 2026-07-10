@@ -10,7 +10,7 @@ Then, where can you find the massive new galaxy I created? Travel to Zubenescham
 
 In addition, I have added a variety of human weapons. The Tesla Slip-Rail Cannon serves as a perfect example: it fires high-velocity projectiles that deal piercing damage to enemy targets.
 
-<img width="1000" height="650" alt="capture 12" src="https://github.com/user-attachments/assets/965c7b5a-f3f6-4ec2-bf11-2f38ac0352a5" />
+<img width="1000" height="600" alt="capture 12" src="https://github.com/user-attachments/assets/ac92faf2-2862-4bc2-82f6-d796ca8dd8d3" />
 
 Second, building on the Alpha War lore, I decided to add four distinct human branches. Full details are as follows.
 
@@ -20,7 +20,7 @@ Fearing total annihilation, humanity split into four separate refugee fleets tha
 
 The first group fled toward the far western galactic fringe. This faction pooled all remaining industrial resources to build a colossal generation city-ship that housed tens of thousands of survivors. Equipped with only a limited stockpile of jump drives, they crossed unstable cosmic rifts and settled within a single isolated western star system, completely cut off from all external supply lines.
 
-<img width="1000" height="650" alt="capture 2" src="https://github.com/user-attachments/assets/c0e2a8a8-01f1-44db-b593-f95584f1a456" />
+<img width="1000" height="600" alt="capture 2" src="https://github.com/user-attachments/assets/a6c7d007-67d7-454d-9425-506c62c1103a" />
 
 This lone sector contained just one habitable rocky planet, lacking sufficient mineral deposits, farmable land and energy ores to sustain a long-term colony. Famine, constant equipment failures and genetic inbreeding plagued their settlement generation after generation.
 
@@ -30,7 +30,7 @@ The second refugee fleet jumped deep into the brutal southern star sectors. To w
 
 Despite their breakthroughs in military technology, they could never overcome the southern void’s unforgiving environment. Constant ion storms corroded starship hulls, toxic atmospheric clouds poisoned colony worlds, and swarms of hostile native alien predators raided supply convoys nonstop.
 
-<img width="1000" height="600" alt="capture 16" src="https://github.com/user-attachments/assets/7c57659c-9c06-420b-a44f-79b4d8f36e3a" />
+<img width="1000" height="600" alt="capture 16" src="https://github.com/user-attachments/assets/16a93b43-33ab-4b58-a8c5-9a63904ac6de" />
 
 Even their most advanced custom warships could not fully counteract the natural disasters of the southern void. Their colonies collapsed bit by bit, and this southern human branch went extinct after two hundred years of desperate struggle. Their secret weapon can be found on Saquergen.
 
@@ -48,7 +48,8 @@ Once you have accumulated a large sum of credits and outfitted your ship with po
 
 Speaking of that massive Korath vessel, a brand-new star system lies close to the galactic core, where you can find the new Korath super battleship. Ordinary starships stand no chance against this behemoth, as it is armed with a staggering 128 fighter bays. The only viable tactic to defeat it is to deploy a heavily armored ship to draw its fire. The optimal decoy vessel is Hope 1, salvaged from ancient human ruins in the western star sectors. Once you use high-damage heavy ordnance to disable its core systems, you can board the giant Korath warship and claim it as your own.
 
-<img width="1000" height="650" alt="capture 4" src="https://github.com/user-attachments/assets/da74b428-ad18-4a09-964d-0bb53f3f324e" />
+<img width="1000" height="600" alt="capture 4" src="https://github.com/user-attachments/assets/1f98cacd-5cb5-49d9-9292-37b133c75974" />
+
 (It's really powerful)
 
 Third, a narrow cosmic bridge stretches between the Xuan Yuan Realm and New Horizon territory. It is neither a single wormhole nor a space station, but a continuous interstellar trade channel formed by a long chain of connected star systems.
@@ -63,7 +64,8 @@ You may ask: what exactly are the Xuan Yuan Realm and New Horizon? Here is their
 
 The Xuan Yuan Realm originally settled in the eastern star system E-Supreme. Centuries ago, brutal civil unrest erupted across every habitable planet in the sector. To make matters worse, an unknown infectious pathogen spread rapidly among the Xuan Yuan population, causing massive casualties and collapsing all local supply chains. Faced with dual crises of violent riots and an unstoppable plague, the surviving Xuan Yuan leaders made a desperate choice. They gathered all functional civilian transport ships and military fleets, then fled through an unstable, volatile wormhole connecting E-Supreme to the central star cluster F-Supreme. The wormhole’s energy flux damaged half their vessels during the transit, costing them countless supplies and irreplaceable historical archives.
 
-<img width="1000" height="650" alt="capture 1" src="https://github.com/user-attachments/assets/d9c2ad38-fe72-4c54-9a04-4a56608cd2d7" />
+<img width="1000" height="600" alt="capture 1" src="https://github.com/user-attachments/assets/c713167f-7808-4947-9f7e-97456c2be0d3" />
+
 (This is "Ship of limit")
 
 After hundreds of years of reconstruction within the central F-Supreme system, their original homeland E-Supreme fell under full occupation by the New Horizon faction. New Horizon originated as a tiny, underdeveloped weak civilization on the far western galactic fringe, barely capable of intersystem travel. Nearby resides the Winter civilization, a mighty Tier 5 cosmic power that emits constant gentle cosmic energy across all surrounding star zones. This pervasive energy aura slowly nourished every planet and vessel belonging to New Horizon, boosting their technology, resource output and military strength over generations. Empowered by their newly enhanced capabilities, New Horizon discovered a dormant western wormhole, expanded eastward step by step, and eventually seized the abandoned empty E-Supreme system left behind when the Xuan Yuan Realm fled.
@@ -86,7 +88,8 @@ For millennia, countless civilizations have fought to contain the Alien threat, 
 
 That is why this mod bears the name "Alien Ascension"...
 
-<img width="1000" height="650" alt="capture 5" src="https://github.com/user-attachments/assets/3cbadb4a-c1e1-4939-bc3a-1a61bb0290f8" />
+<img width="1000" height="600" alt="capture 5" src="https://github.com/user-attachments/assets/8f2abeee-3d8b-4805-a668-a3c79956810d" />
+
 (The galactic map)
 
 You can access a unique galaxy connected by a wormhole in Fasitopfar — this is the domain ruled by the Drak. The exclusive star sector fully governed by the Drak race belongs to a powerful Type IV civilization. This secluded zone acts as the cosmic pivot that maintains and regulates the fundamental operating rules of the entire universe, rather than merely governing a single galaxy. The Drak hold absolute authority over cosmic laws yet remain completely indifferent to all mortal civilizations scattered across the void. No matter what catastrophes, wars or plagues befall other star systems, the Drak will never intervene, offer aid or mediate disputes, firmly adhering to their absolute non-interference creed. Even if travelers fully understand that this sector controls universal physical rules, they will spot no visible creatures, facilities or starships upon landing on its central planet. No trace of living Drak can be found anywhere (It is universally acknowledged that Drak are ship-born lifeforms). The only strange sensation visitors experience is faint, constant ripples of deep cosmic energy flowing across every inch of the planet’s surface and surrounding space — a silent sign of the immense hidden power sustaining all cosmic order.
@@ -94,7 +97,8 @@ You can access a unique galaxy connected by a wormhole in Fasitopfar — this is
 
 Similar to the Drak race, the Winter faction is also an advanced civilization residing in the star system Dropstar, located in the northwest of the galaxy I created. Only a single wormhole links their territory to remote outer star regions. Their starships wield unmatched destructive power; even the strongest vessels from the Xuan Yuan Realm can be wiped out in an instant. The Winter faction never communicates with any other species, and no civilization across the cosmos can confirm whether they are living creatures or sentient machinery.
 
-<img width="1000" height="650" alt="capture 10" src="https://github.com/user-attachments/assets/1115dbef-1c35-4bd7-9c18-446d8103fba7" />
+<img width="1000" height="600" alt="capture 10" src="https://github.com/user-attachments/assets/d3a0b489-ebb1-4618-874e-1f326d78a0bc" />
+
 (The black ones are Winter ships)
 
 Fifth, the western reaches of DN space are home to the conflict-ridden Righnec civilization.
@@ -115,18 +119,19 @@ Next, far in the extreme eastern reaches of the galaxy lies a terrifying, ruthle
 
 Have you ever heard of the Luminar Federation? The Luminar Federation occupies a compact cluster of star systems deep in the eastern galaxy, accessible solely through one black hole jump point. Its earliest inhabitants are native lifeforms dwelling near the black hole’s accretion disk. By chance, they ventured into the black hole’s dimensional passage and stumbled upon this isolated, hidden small galaxy, which became their permanent homeland.
 
-<img width="1000" height="650" alt="capture 14" src="https://github.com/user-attachments/assets/c1181fdd-dd41-4c27-ab2f-469f2d1a1fb2" />
+<img width="1000" height="600" alt="capture 14" src="https://github.com/user-attachments/assets/ae3c831f-445c-4551-9cb6-1a9d6ffbe656" />
 
 The Luminar have not mastered large capital ship technology yet; all their vessels remain relatively small in size. Their society divides its workforce into three core functional branches, each equipped with specialized gear for their roles. Explorers deploy unmanned survey probes to map unknown nebulae and unmarked planets. Miners utilize tractor beams and industrial mining lasers to extract stellar resources efficiently. Defenders guard the entire star cluster with heavy bombardment cannons and plasma artillery, though the federation has never faced foreign invaders or large-scale external attacks in its recorded history.
 
-<img width="1000" height="650" alt="capture 3" src="https://github.com/user-attachments/assets/7fa5e8f6-7c41-427e-bad5-050b78a13598" />
+<img width="1000" height="600" alt="capture 3" src="https://github.com/user-attachments/assets/c69d0b97-1a78-48b7-b834-8ee09b9f273e" />
+
 (Their map)
 
 Every habitable world within Luminar territory manufactures several unique starship variants exclusive to that planet, creating distinct regional fleets across the federation.
 
 Last, there's an image about Superpower e & Superpower f
 
-<img width="1000" height="650" alt="capture 11" src="https://github.com/user-attachments/assets/bf0d3140-9152-4053-8512-d4438fcfcf35" />
+<img width="1000" height="600" alt="capture 11" src="https://github.com/user-attachments/assets/cab4d805-c0e8-4396-b48b-30bbe41eaa6a" />
 
 That concludes the full storyline. This mod is still under development, and I hope you will enjoy it.
 
