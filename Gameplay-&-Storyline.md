@@ -1,4 +1,6 @@
-First, there's a hidden galaxy in the east of the main map, but how do you get in?
+Well, let me introduce more about the storyline and gameplays.
+
+First, there's a hidden galaxy (namely Luminar Federation sector) in the east of the main map, but how do you get in?
 
 You have to locate the secret star system hidden deep within the galactic core, Sagittarius A*.
 
@@ -70,6 +72,8 @@ The Xuan Yuan Realm originally settled in the eastern star system E-Supreme. Cen
 
 After hundreds of years of reconstruction within the central F-Supreme system, their original homeland E-Supreme fell under full occupation by the New Horizon faction. New Horizon originated as a tiny, underdeveloped weak civilization on the far western galactic fringe, barely capable of intersystem travel. Nearby resides the Winter civilization, a mighty Tier 5 cosmic power that emits constant gentle cosmic energy across all surrounding star zones. This pervasive energy aura slowly nourished every planet and vessel belonging to New Horizon, boosting their technology, resource output and military strength over generations. Empowered by their newly enhanced capabilities, New Horizon discovered a dormant western wormhole, expanded eastward step by step, and eventually seized the abandoned empty E-Supreme system left behind when the Xuan Yuan Realm fled.
 
+Additionally, in the south of Xuanyuan  space, Space Travelers with their huge ship is also fighting against the aliens...
+
 Fourth, the DN Corporation.
 
 DN Corporation has grown into an unparalleled galactic manufacturing giant over centuries. It controls nearly all production lines for starship equipment, stealth armaments and heavy ordnance across most star sectors, supplying weapons and hardware to nearly every major faction in the galaxy. Thanks to its complete industrial monopoly, DN maintains a strict neutral stance during all interstellar conflicts, as every force relies on its supplies to sustain their fleets and planetary defenses.
@@ -129,7 +133,7 @@ The Luminar have not mastered large capital ship technology yet; all their vesse
 
 Every habitable world within Luminar territory manufactures several unique starship variants exclusive to that planet, creating distinct regional fleets across the federation.
 
-Last, there's an image about Superpower e & Superpower f
+Last, there's an image about Superpower e & Superpower f (Their spaceships are like tanks)
 
 <img width="1000" height="600" alt="capture 11" src="https://github.com/user-attachments/assets/cab4d805-c0e8-4396-b48b-30bbe41eaa6a" />
 
